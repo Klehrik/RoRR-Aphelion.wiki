@@ -14,6 +14,8 @@ red    - c9273d
 orange - d96635
 -->
 
+Close this page if you would like to unlock and learn what each item does yourself in-game.  
+
 <table>
     <thead>
         <tr>
