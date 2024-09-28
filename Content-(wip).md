@@ -17,7 +17,7 @@ orange - d96635
 <table>
     <thead>
         <tr>
-            <th align="center">Sprite</th>
+            <th align="center"></th>
             <th align="center">Item</th>
             <th align="center">Pickup</th>
             <th align="center">Description</th>
@@ -53,6 +53,126 @@ orange - d96635
             <td align="center"><b>Ration</c></td>
             <td align="center">Receive a large heal when in peril. Recharges over time.</td>
             <td align="center">Falling below $\color{#cf6666}\textsf{25\% health}$ heals you for $\color{#7eb686}\textsf{50%}$ $\color{#555555}\textsf{(+7\% per stack, hyperbolic)}$ $\color{#7eb686}\textsf{health}$. Recharges after a $\color{#319ad2}\textsf{4}$ $\color{#555555}\textsf{(-20\% per stack, hyperbolic)}$ $\color{#319ad2}\textsf{minute}$ cooldown, or $\color{#319ad2}\textsf{upon entering a new stage}$.</p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/dc794de4-e219-45f0-9b89-928c3f332294"></td>
+            <td align="center"><b>Withered Branch</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/121b2144-121f-445f-a955-16c6ac6a241b"></td>
+            <td align="center"><b>Silica Packet</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/f298dcd3-e1f1-4de9-ade8-57d8701994e4"></td>
+            <td align="center"><b>Bandana</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/88e6fc5e-6629-4c2f-b276-fd34984bfa70"></td>
+            <td align="center"><b>Crimson Scarf</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/d46a10a5-e9fa-4a75-99dc-7423660c173a"></td>
+            <td align="center"><b>Explosive Spear</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/3224db25-3d41-4ede-a699-7ec2dcb7c0a9"></td>
+            <td align="center"><b>Obelisk Shard</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/88bb5015-a2cd-4669-80f0-260ef5f0e293"></td>
+            <td align="center"><b>Relic Guard</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/1c784a9d-3bd8-44e3-bc3c-1187857a7ce3"></td>
+            <td align="center"><b>Six Shooter</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/828190c7-85bb-4198-8e7d-507fe02a0e06"></td>
+            <td align="center"><b>Phi Construct</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/27dcffe4-400e-4503-b308-a304dc307de7"></td>
+            <td align="center"><b>Overloaded Capacitor</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/473868ae-bd7f-45f6-90e8-e05b8649f23e"></td>
+            <td align="center"><b>Stiletto</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/ea730fe3-b66c-4589-a5a1-ac2a82528285"></td>
+            <td align="center"><b>Whimsical Star</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/90366deb-7892-474a-a698-ff52934c2131"></td>
+            <td align="center"><b>Stimulants</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/f3153b88-66ce-4a0f-9889-9625abd2c07a"></td>
+            <td align="center"><b>Magic Dagger</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/08bc008a-e55a-456e-b1f6-6ba8db004a80"></td>
+            <td align="center"><b>Shattered Glass</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
         </tr>
     </tbody>
 </table>
