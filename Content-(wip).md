@@ -17,7 +17,7 @@ orange - d96635
 <table>
     <thead>
         <tr>
-            <th align="center">Sprite</th>
+            <th align="center"></th>
             <th align="center">Item</th>
             <th align="center">Pickup</th>
             <th align="center">Description</th>
@@ -59,16 +59,16 @@ orange - d96635
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/dc794de4-e219-45f0-9b89-928c3f332294"></td>
             <td align="center"><b>Withered Branch</c></td>
-            <td align="center"></td>
-            <td align="center"></p>
+            <td align="center">Chance to wither enemies on hit.</td>
+            <td align="center">$\color{#efd27b}\textsf{15\%}$ $\color{#555555}\textsf{(+10\% per stack)}$ $\color{#efd27b}\textsf{chance}$ on hit to $\color{#cf6666}\textsf{wither}$ an enemy. Each stack of $\color{#cf6666}\textsf{wither}$ deals $\color{#efd27b}\textsf{15\% damage per 0.5 seconds}$.</p>
         </tr>
     </tbody>
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/121b2144-121f-445f-a955-16c6ac6a241b"></td>
             <td align="center"><b>Silica Packet</c></td>
-            <td align="center"></td>
-            <td align="center"></p>
+            <td align="center">Gain temporary items upon entering a new stage. Temporary items last longer.</td>
+            <td align="center">Gain $\color{#efd27b}\textsf{2}$ $\color{#555555}\textsf{(+1 per stack)}$ $\color{#efd27b}\textsf{random temporary items}$ $\color{#319ad2}\textsf{upon entering a new stage}$. $\color{#efd27b}\textsf{Temporary items}$ last for $\color{#319ad2}\textsf{18\%}$ $\color{#555555}\textsf{(+12\% per stack)}$ $\color{#319ad2}\textsf{longer}$.</p>
         </tr>
     </tbody>
     <tbody>
