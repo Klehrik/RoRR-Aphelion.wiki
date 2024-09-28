@@ -36,7 +36,7 @@ orange - d96635
             <td align="center"><img src="https://github.com/user-attachments/assets/cac8293f-3e4b-44f3-a418-bec545eebc00"></td>
             <td align="center"><b>Calamari Skewers</c></td>
             <td align="center">Activating an interactable heals you.</td>
-            <td align="center">Activating an interactable $\color{#7eb686}\textsf{heals you}$ for $\color{#7eb686}\textsf{9\\%}$ $\color{#555555}\textsf{(+4.5% per stack, hyperbolic)}$ $\color{#7eb686}\textsf{health}$.</p>
+            <td align="center">Activating an interactable $\color{#7eb686}\textsf{heals you}$ for $\color{#7eb686}\textsf{9\%}$ $\color{#555555}\textsf{(+4.5% per stack, hyperbolic)}$ $\color{#7eb686}\textsf{health}$.</p>
         </tr>
     </tbody>
     <tbody>
