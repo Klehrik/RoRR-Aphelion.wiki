@@ -11,7 +11,6 @@
             <th align="right">Description</th>
         </tr>
     </thead>
-
     <tbody>
         <tr>
             <td align="left">Ballistic Vest</td>
