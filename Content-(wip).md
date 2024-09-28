@@ -1,4 +1,4 @@
-‎<!---
+<!---
 [text]
 yellow - #efd27b
 blue   - #319ad2
@@ -29,6 +29,30 @@ orange - d96635
             <td align="center"><b>Ballistic Vest</c></td>
             <td align="center">Reduce incoming damage by 5% and gain a small shield.</td>
             <td align="center">Increase $\color{#7eb686}\textsf{armor}$ by $\color{#7eb686}\textsf{5}$ $\color{#555555}\textsf{(+5 per stack)}$ and gain a $\color{#319ad2}\textsf{20}$ $\color{#555555}\textsf{(+15 per stack)}$ $\color{#319ad2}\textsf{health shield}$.</p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/cac8293f-3e4b-44f3-a418-bec545eebc00"></td>
+            <td align="center"><b>Calamari Skewers</c></td>
+            <td align="center">Activating an interactable heals you.</td>
+            <td align="center">Activating an interactable $\color{#7eb686}\textsf{heals you}$ for $\color{#7eb686}\textsf{9\\%}$ $\color{#555555}\textsf{(+4.5% per stack, hyperbolic)}$ $\color{#7eb686}\textsf{health}$.</p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/c3b9429c-cb6b-46c5-bc13-c3b107cf43cd"></td>
+            <td align="center"><b>Heart Locket</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center"><img src="https://github.com/user-attachments/assets/483a966b-9db9-4b29-b512-b127a6a8be1c"></td>
+            <td align="center"><b>Ration</c></td>
+            <td align="center"></td>
+            <td align="center"></p>
         </tr>
     </tbody>
 </table>
