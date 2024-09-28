@@ -36,7 +36,7 @@ orange - d96635
             <td align="center"><img src="https://github.com/user-attachments/assets/cac8293f-3e4b-44f3-a418-bec545eebc00"></td>
             <td align="center"><b>Calamari Skewers</c></td>
             <td align="center">Receive a large heal after rapidly killing 4 enemies.</td>
-            <td align="center">Killing $\color{#efd27b}\textsf{4}$ enemies within $\color{#efd27b}\textsf{1 second}$ heals you for $\color{#7eb686}\textsf{20 }$$\color{#555555}\textsf{(+20 per stack) }$$\color{#7eb686}\textsf{health + }$$\color{#7eb686}\textsf{10% missing health}$. Has a $\color{#319ad2}\textsf{2 second}$ cooldown.</p>
+            <td align="center">Killing $\color{#efd27b}\textsf{4}$ enemies within $\color{#efd27b}\textsf{1 second}$ heals you for $\color{#7eb686}\textsf{20}$ $\color{#555555}\textsf{(+20 per stack)}$ $\color{#7eb686}\textsf{health + 10\% missing health}$. Has a $\color{#319ad2}\textsf{2 second}$ cooldown.</p>
         </tr>
     </tbody>
     <tbody>
@@ -52,7 +52,7 @@ orange - d96635
             <td align="center"><img src="https://github.com/user-attachments/assets/483a966b-9db9-4b29-b512-b127a6a8be1c"></td>
             <td align="center"><b>Ration</c></td>
             <td align="center">Receive a large heal when in peril. Recharges over time.</td>
-            <td align="center">Falling below $\color{#cf6666}\textsf{25% health}$ heals you for $\color{#7eb686}\textsf{50% }$$\color{#555555}\textsf{(+7% per stack, hyperbolic) }$$\color{#7eb686}\textsf{health}$. Recharges after a $\color{#319ad2}\textsf{4 }$$\color{#555555}\textsf{(-20% per stack, hyperbolic) }$$\color{#319ad2}\textsf{minute}$ cooldown, or $\color{#319ad2}\textsf{upon entering a new stage}$.</p>
+            <td align="center">Falling below $\color{#cf6666}\textsf{25\% health}$ heals you for $\color{#7eb686}\textsf{50%}$ $\color{#555555}\textsf{(+7\% per stack, hyperbolic)}$ $\color{#7eb686}\textsf{health}$. Recharges after a $\color{#319ad2}\textsf{4}$ $\color{#555555}\textsf{(-20\% per stack, hyperbolic)}$ $\color{#319ad2}\textsf{minute}$ cooldown, or $\color{#319ad2}\textsf{upon entering a new stage}$.</p>
         </tr>
     </tbody>
 </table>
