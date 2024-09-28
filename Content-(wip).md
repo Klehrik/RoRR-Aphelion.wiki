@@ -17,7 +17,7 @@ orange - d96635
 <table>
     <thead>
         <tr>
-            <th style="min-width:50px" align="center"></th>
+            <th align="center" style="min-width:1000px"></th>
             <th align="center">Item</th>
             <th align="center">Pickup</th>
             <th align="center">Description</th>
