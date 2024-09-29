@@ -158,7 +158,7 @@ Close this page if you would like to unlock and learn what each item does for yo
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/90366deb-7892-474a-a698-ff52934c2131"></td>
-            <td align="center"><p>$\color{#c9273d}\textsf{Stimulants}$</p></td>
+            <td align="center"><p>$\color{#d96635}\textsf{Stimulants}$</p></td>
             <td align="center"></td>
             <td align="center"><p></p></td>
         </tr>
@@ -166,7 +166,7 @@ Close this page if you would like to unlock and learn what each item does for yo
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/f3153b88-66ce-4a0f-9889-9625abd2c07a"></td>
-            <td align="center"><p>$\color{#c9273d}\textsf{Magic Dagger}$</p></td>
+            <td align="center"><p>$\color{#d96635}\textsf{Magic Dagger}$</p></td>
             <td align="center"></td>
             <td align="center"><p></p></td>
         </tr>
@@ -174,7 +174,7 @@ Close this page if you would like to unlock and learn what each item does for yo
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/08bc008a-e55a-456e-b1f6-6ba8db004a80"></td>
-            <td align="center"><p>$\color{#c9273d}\textsf{Shattered Glass}$</p></td>
+            <td align="center"><p>$\color{#d96635}\textsf{Shattered Glass}$</p></td>
             <td align="center"></td>
             <td align="center"><p></p></td>
         </tr>
