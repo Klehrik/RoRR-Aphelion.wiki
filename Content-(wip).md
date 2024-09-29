@@ -78,7 +78,7 @@ Close this page if you would like to unlock and learn what each item does for yo
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/f298dcd3-e1f1-4de9-ade8-57d8701994e4"></td>
-            <td align="center"><b>Bandana</c></td>
+            <td align="center"><b>$\color{#75b458}\textsf{Bandana}$</c></td>
             <td align="center"></td>
             <td align="center"></p>
         </tr>
@@ -86,7 +86,7 @@ Close this page if you would like to unlock and learn what each item does for yo
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/88e6fc5e-6629-4c2f-b276-fd34984bfa70"></td>
-            <td align="center"><b>Crimson Scarf</c></td>
+            <td align="center"><b>$\color{#75b458}\textsf{Crimson Scarf}$</c></td>
             <td align="center"></td>
             <td align="center"></p>
         </tr>
@@ -94,7 +94,7 @@ Close this page if you would like to unlock and learn what each item does for yo
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/d46a10a5-e9fa-4a75-99dc-7423660c173a"></td>
-            <td align="center"><b>Explosive Spear</c></td>
+            <td align="center"><b>$\color{#75b458}\textsf{Explosive Spear}$</c></td>
             <td align="center"></td>
             <td align="center"></p>
         </tr>
@@ -102,7 +102,7 @@ Close this page if you would like to unlock and learn what each item does for yo
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/3224db25-3d41-4ede-a699-7ec2dcb7c0a9"></td>
-            <td align="center"><b>Obelisk Shard</c></td>
+            <td align="center"><b>$\color{#75b458}\textsf{Obelisk Shard}$</c></td>
             <td align="center"></td>
             <td align="center"></p>
         </tr>
@@ -110,7 +110,7 @@ Close this page if you would like to unlock and learn what each item does for yo
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/88bb5015-a2cd-4669-80f0-260ef5f0e293"></td>
-            <td align="center"><b>Relic Guard</c></td>
+            <td align="center"><b>$\color{#75b458}\textsf{Relic Guard}$</c></td>
             <td align="center"></td>
             <td align="center"></p>
         </tr>
@@ -118,7 +118,7 @@ Close this page if you would like to unlock and learn what each item does for yo
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/1c784a9d-3bd8-44e3-bc3c-1187857a7ce3"></td>
-            <td align="center"><b>Six Shooter</c></td>
+            <td align="center"><b>$\color{#75b458}\textsf{Six Shooter}$</c></td>
             <td align="center"></td>
             <td align="center"></p>
         </tr>
@@ -126,7 +126,7 @@ Close this page if you would like to unlock and learn what each item does for yo
     <tbody>
         <tr>
             <td align="center"><img src="https://github.com/user-attachments/assets/828190c7-85bb-4198-8e7d-507fe02a0e06"></td>
-            <td align="center"><b>Phi Construct</c></td>
+            <td align="center"><b>$\color{#75b458}\textsf{Phi Construct}$</c></td>
             <td align="center"></td>
             <td align="center"></p>
         </tr>
