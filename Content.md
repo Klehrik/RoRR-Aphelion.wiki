@@ -182,6 +182,8 @@ Close this page if you would like to unlock and learn what each item does for yo
     </tbody>
 </table>
 
+<br>
+
 <table>
     <thead>
         <tr>
