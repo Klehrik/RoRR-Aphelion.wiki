@@ -22,6 +22,7 @@ Close this page if you would like to unlock and learn what each item does for yo
 
 <br>
 
+### Items
 <table>
     <thead>
         <tr>
@@ -195,6 +196,7 @@ Close this page if you would like to unlock and learn what each item does for yo
 
 <br>
 
+### Skills
 <table>
     <thead>
         <tr>
