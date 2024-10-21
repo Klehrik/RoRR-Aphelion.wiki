@@ -17,7 +17,7 @@ orange - d96635
 Close this page if you would like to unlock and learn what each item does for yourself in-game.  
 (This page does not render properly on mobile for some reason.)  
 
-### Misc.
+### Misc. Changes
 - Huntress' Blink grants 15 i-frames.
 
 <br>
