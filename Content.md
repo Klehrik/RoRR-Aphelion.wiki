@@ -20,8 +20,6 @@ Close this page if you would like to unlock and learn what everything does for y
 ### Misc. Changes
 - Huntress' Blink grants 15 i-frames.
 
-<br>
-
 ### Items
 <table>
     <thead>
@@ -193,8 +191,6 @@ Close this page if you would like to unlock and learn what everything does for y
         </tr>
     </tbody>
 </table>
-
-<br>
 
 ### Skills
 <table>
