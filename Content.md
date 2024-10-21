@@ -18,7 +18,7 @@ Close this page if you would like to unlock and learn what everything does for y
 (This page does not render properly on mobile for some reason.)  
 
 ### Misc. Changes
-- Huntress' Blink grants 15 i-frames.
+- Huntress : Blink grants 15 i-frames.
 
 ### Items
 <table>
