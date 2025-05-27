@@ -107,7 +107,7 @@ Close this page if you would like to unlock and learn what everything does for y
             <td align="center"><img src="https://github.com/user-attachments/assets/27bd3bda-ac82-4a92-9d75-de74b1f78782"></td>
             <td align="center"><p>$\color{#75b458}\textsf{Explosive Spear}$</p></td>
             <td align="center">Throw out an explosive spear on a high damage hit. Recharges over time.</td>
-            <td align="center"><p>Throw an $\color{#cf6666}\textsf{explosive spear}$ on a hit that deals $\color{#319ad2}\textsf{at least 200\% damage}$, $\color{#efd27b}\textsf{stunning}$ an enemy for $\color{#efd27b}\textsf{4x12\%}$ $\color{#555555}\textsf{(+6\% per stack)}$ $\color{#efd27b}\textsf{TOTAL damage}$ and $\color{#efd27b}\textsf{exploding}$ for $\color{#efd27b}\textsf{200\%}$ $\color{#555555}\textsf{(+100\% per stack)}$ $\color{#efd27b}\textsf{TOTAL damage}$ after a short delay. Has a $\color{#319ad2}\textsf{10 second}$ cooldown.</p></td>
+            <td align="center"><p>Throw an $\color{#cf6666}\textsf{explosive spear}$ on a hit that deals $\color{#319ad2}\textsf{at least 200\% damage}$, $\color{#efd27b}\textsf{stunning}$ an enemy for $\color{#efd27b}\textsf{3x30\%}$ $\color{#555555}\textsf{(+30\% per stack)}$ $\color{#efd27b}\textsf{damage}$ and $\color{#efd27b}\textsf{exploding}$ for $\color{#efd27b}\textsf{100\%}$ $\color{#555555}\textsf{(+50\% per stack)}$ $\color{#efd27b}\textsf{TOTAL damage}$ after a short delay. Has a $\color{#319ad2}\textsf{10 second}$ cooldown.</p></td>
         </tr>
     </tbody>
     <tbody>
